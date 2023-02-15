@@ -15,7 +15,7 @@ This JSON-Schema-Builder App was developed to:
 
 ## Features
 - user-friendly viewer for JSON schemas
-- edit JSON schemas
+- edit JSON schemas [github-resource](http://jlblcc.github.io/json-schema-viewer)
 - maintain and update a JSON schema (versioning by GitHub)
 - download the schema from the UI
 - generate and download API client libraries (SDK generation) based on the selected schema (using [openapi-generator-cli](https://github.com/OpenAPITools/openapi-generator-cli))
